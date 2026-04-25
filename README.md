@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Online Banking Management System
   
 This is a project built with [Chef](https://chef.convex.dev) using [Convex](https://convex.dev) as its backend.
@@ -27,3 +28,7 @@ Check out the [Convex docs](https://docs.convex.dev/) for more information on ho
 ## HTTP API
 
 User-defined http routes are defined in the `convex/router.ts` file. We split these routes into a separate file from `convex/http.ts` to allow us to prevent the LLM from modifying the authentication routes.
+=======
+# Online_Banking_Management_System
+Online_Banking_Management_System
+>>>>>>> cf4d1ec1e061f43a13c8d0df6dcd753b1cd38baf
